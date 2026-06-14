@@ -1,0 +1,25 @@
+{
+  "active": true,
+  "jamId": "jam_1781137731981",
+  "theme": "Zombies",
+  "startsAt": "2026-06-11T00:28:51.981Z",
+  "submissionsCloseAt": "2026-06-17",
+  "prizePool": 0,
+  "currency": "USD",
+  "status": "submissions_open",
+  "gif": "https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdG9hYXl5M2xicWc2bGh3cjBueml1czA5MTJxOXhxNHVsN2d6ZXIyZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/nkm2kc4y8vcLwhRGjX/giphy.gif",
+  "announcement": {
+    "guildId": "1513629738164424887",
+    "channelId": "1513698536556859638",
+    "messageId": "1514426159918612642"
+  },
+  "submissions": [
+    {
+      "userId": "409120027304919050",
+      "username": "imprettyfamous",
+      "gameName": "Butt Stuff: A Hero's Journey",
+      "gameLink": "https://dodoot.itch.io/milki-delivery-demo",
+      "submittedAt": "2026-06-11T00:29:22.830Z"
+    }
+  ]
+}
